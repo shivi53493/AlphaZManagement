@@ -1,0 +1,59 @@
+{% extends 'home/home_base.html' %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<div class="hero-section text-center bg-white">
+    <div class="container col-lg-8 mx-auto">
+        <h1 class="display-4 fw-bold">Your All-in-One Management Solution</h1>
+        <p class="lead text-muted">Seamlessly manage your school, hospital, library, hotel, and more from a single, powerful dashboard.</p>
+    </div>
+</div>
+
+<!-- Management System Cards -->
+<div class="container pb-5">
+    <h2 class="text-center mb-4 fw-light">Select a System to Get Started</h2>
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 text-center shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-bank2 fs-1 mb-3" style="color: var(--primary-color);"></i>
+                    <h5 class="card-title">School Management</h5>
+                    <p class="card-text text-muted small">Manage students, faculty, and courses with ease.</p>
+                    <a href="#" class="btn btn-custom-primary">Go to School</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 text-center shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-hospital fs-1 mb-3" style="color: var(--primary-color);"></i>
+                    <h5 class="card-title">Hospital Management</h5>
+                    <p class="card-text text-muted small">Streamline patient records, appointments, and billing.</p>
+                    <a href="#" class="btn btn-custom-primary">Go to Hospital</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 text-center shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-book fs-1 mb-3" style="color: var(--primary-color);"></i>
+                    <h5 class="card-title">Library Management</h5>
+                    <p class="card-text text-muted small">Catalog books, track loans, and manage members.</p>
+                    <a href="#" class="btn btn-custom-primary">Go to Library</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 text-center shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-building fs-1 mb-3" style="color: var(--primary-color);"></i>
+                    <h5 class="card-title">Hotel Management</h5>
+                    <p class="card-text text-muted small">Handle bookings, guests, and room availability.</p>
+                    <a href="#" class="btn btn-custom-primary">Go to Hotel</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock content %}
